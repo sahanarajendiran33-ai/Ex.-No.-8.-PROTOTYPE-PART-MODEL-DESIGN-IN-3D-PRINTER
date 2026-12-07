@@ -46,9 +46,10 @@
 ###   7.	Open the file from the USB storage and select the Print option.
 
 ## Output:
+<img width="846" height="476" alt="image" src="https://github.com/user-attachments/assets/685b021e-965c-41c2-bd34-05719827a969" />
 
-### Name:
-### Register Number:
+### Name: sahana R
+### Register Number: 26019106
 
 ## RESULT:
 ###   Thus a prototype of the given part model is developed using 3D Printer.
